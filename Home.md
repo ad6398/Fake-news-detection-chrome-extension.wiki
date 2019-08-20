@@ -16,15 +16,18 @@ Click-bait waste a lot of productive time of people. These headlines are written
 
 ### Process flow Diagram
 ![image](/home/ad/Downloads/gsoc19.png)
+
+### Modules
 Divided into two parts:
 1. **Frontend/ Chrome extension part**: Regular struct like all other chrome extensions. content scripts `facebook.js`, `twitter.js`, `newsWeb.js`, scraps news post and send it to server-side for its verification.
-2. Backend/ Server-side:  
-    * Fake News/ML: consist of all py script to test- processing, generate embedding, generate hand feature and model weight.
-    * Fake News/News_Scrapper: scripts to scrap news and authentic news from two websites on a regular interval with help of News-please API.
-    * Fake News/ DB: contain Postgres DB table definition to store news.
-    * Fake News/ Cache: definition of Cache table to store the result from various source so that we don't need to call ML model always for the same post.
-    * Fake News/ application.py: main Flask APP which handles post request, Scheduled scrapping of news, etc.
-    * Fake News/ API_manager.py : app manager to handle DB migration and hosting. 
+2. **Backend/ Server-side**:  
+    *` Fake News/ML`: consist of all py script to test- processing, generate embedding, generate hand feature and model weight.
+    * `Fake News/News_Scrapper`: scripts to scrap news and authentic news from two websites on a regular interval with help of News-please API.
+    * `Fake News/ DB`: contain Postgres DB table definition to store news.
+    * `Fake News/ Cache`: definition of Cache table to store the result from various source so that we don't need to call ML model always for the same post.
+    * `Fake News/ application.py`: main Flask APP which handles post request, Scheduled scrapping of news, etc.
+    * `Fake News/ API_manager.py` : app manager to handle DB migration and hosting. 
+
 
    
 
