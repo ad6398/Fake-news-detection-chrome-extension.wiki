@@ -1,5 +1,9 @@
 # GSoC'19: Social Street Smart (final report)
+_**Amardeep Kumar**_
+
 Gitlab Link: [AOSSIE: Social street Smart](https://gitlab.com/aossie/social-street-smart)
+
+Live API end point: [http://13.233.115.232:8091/predict](http://13.233.115.232:8091/predict)
 
 ***
 
@@ -8,6 +12,7 @@ With the advent of Internet, the problems faced by the people have also grown. T
 Click-bait waste a lot of productive time of people. These headlines are written in a very catchy manner such that people are tempted to click these links and they don’t contain any relevant information, hence making it necessary to warn a user about click-bait. _The aim of this project is to develop a Chrome Extension to make Internet a safer and more productive service for the users._
 
 ## Developer Manual
+These are mainly for fake news Part of project.
 ### Tech Stacks and skills used
 * JavaScript, Chrome Extension Development(Node.js, Gulp packages, WebD)
 * Python, Flask REST API, PostgreSQL Database, Flask-SQLAlchemy
