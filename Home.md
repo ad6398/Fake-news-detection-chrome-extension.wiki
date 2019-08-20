@@ -138,7 +138,30 @@ change directory to `server/Fake News/`
 
 10. run `python API_manager.py runserver` to start API on local machine
 
-## Work and PR
+## Work and PRs
+* [ MR 8 (merged) : created structured directory, Basic UI and Popup](https://gitlab.com/aossie/social-street-smart/merge_requests/8)
 
-   
+* [MR 10 (merged) : Data sets and trained ML model for ClickBait classifier](https://gitlab.com/aossie/social-street-smart/merge_requests/10)
+
+* [MR 12(Merged): Fake news ML models](https://gitlab.com/aossie/social-street-smart/merge_requests/12)
+
+* [MR 15 (open) : Fake news API](https://gitlab.com/aossie/social-street-smart/merge_requests/15)
+
+* [MR 16 (open) :ML API on AWS and backend part](https://gitlab.com/aossie/social-street-smart/merge_requests/16)
+
+* [MR 17 (open) :content script for news website](https://gitlab.com/aossie/social-street-smart/merge_requests/17)
+
+* [MR 19 (open): content script for twitter](https://gitlab.com/aossie/social-street-smart/merge_requests/19)
+
+* [MR 23 (open): Content script for Facebook](https://gitlab.com/aossie/social-street-smart/merge_requests/23)
+
+* [MR 24 (open) : Databases integration](https://gitlab.com/aossie/social-street-smart/merge_requests/24)
+
+* [MR 26 (open) : Cache system and API manager](https://gitlab.com/aossie/social-street-smart/merge_requests/26)
+
+* [MR 27 (open) : Scraping scheduler, testing and DB, Cache integration](https://gitlab.com/aossie/social-street-smart/merge_requests/27)
+
+
+
+       
 
