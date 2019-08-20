@@ -139,6 +139,8 @@ change directory to `server/Fake News/`
 10. run `python API_manager.py runserver` to start API on local machine
 
 ## Work and PRs
+
+### List of PR during GSoC working period:
 * [ MR 8 (merged) : created structured directory, Basic UI and Popup](https://gitlab.com/aossie/social-street-smart/merge_requests/8)
 
 * [MR 10 (merged) : Data sets and trained ML model for ClickBait classifier](https://gitlab.com/aossie/social-street-smart/merge_requests/10)
@@ -160,6 +162,17 @@ change directory to `server/Fake News/`
 * [MR 26 (open) : Cache system and API manager](https://gitlab.com/aossie/social-street-smart/merge_requests/26)
 
 * [MR 27 (open) : Scraping scheduler, testing and DB, Cache integration](https://gitlab.com/aossie/social-street-smart/merge_requests/27)
+
+### Future work and improvement
+* UI can be improved.
+
+* custom word embedding trained on Indian News corpus will produce a better result.
+
+* list of News website, facebook pages, twitter handle needs to be extended more for scalability.
+
+* session manager and activity logs for API hosted on the server.
+* Integration of News Origin detector.
+
 
 
 
