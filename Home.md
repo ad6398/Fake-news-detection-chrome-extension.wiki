@@ -136,6 +136,7 @@ change directory to `server/Fake News/`
 
       ![webNews_req](/uploads/b037653aca8a62fdaeb4fa43dff03600/webNews_req.png)
 
+10. run `python API_manager.py runserver` to start API on local machine
 
 ## Work and PR
 
