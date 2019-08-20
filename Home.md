@@ -28,6 +28,116 @@ Divided into two parts:
     * `Fake News/ application.py`: main Flask APP which handles post request, Scheduled scrapping of news, etc.
     * `Fake News/ API_manager.py` : app manager to handle DB migration and hosting. 
 
+### Installation guide
+Clone the repository :
+git clone https://gitlab.com/aossie/social-street-smart.git
+
+_**for chrome extension**_
+1. Install node.js, git
+
+2. Change the directory :
+    `cd social-street-smart/`
+
+3. Install the dependencies :
+     `npm install`
+
+4. Build the extension :
+     `gulp build`
+
+_**for backend/ server**_
+
+change directory to `server/Fake News/`
+
+1. install and activate virtualenv
+
+
+2. install all required libraries: 
+
+     `pip install -r requirements.txt`
+
+3. also install nltk files, open python terminal:
+
+   ```
+    1. import nltk
+    2. nltk.download('punkt')
+    3. nltk.download('wordnet')
+    4. nltk.download('stopwords')
+   ```
+
+
+4. install postgres for DB and cache
+
+   `sudo apt install postgresql postgresql-contrib`
+
+5. create a db
+
+    `sudo -u postgres createdb fakeNewsDB`
+
+    if there is error and required to create user:
+
+        ` sudo -u postgres createuser "usernameOfUrPC"`
+
+
+
+6.  to install chrome driver for news web scrapping(if not installed already)
+
+    `sudo apt-get install chromium-chromedriver`
+
+     if there is path error:
+
+     #Adding the path to the selenium line:
+
+     `driver = webdriver.Chrome("/usr/lib/chromium-browser/chromedriver")`
+
+
+      
+7. to create all table and handle migration. Do this once
+   
+   ```
+   python API_manager.py db init
+
+   python API_manager.py db migrate
+
+   python API_manager.py db upgrade
+
+
+   ```
+
+
+
+
+8. to test if data is committed to DB properly or not
+   
+
+   1. login to DB:
+
+      `sudo -u postgres psql`
+
+   2. open DB: list all tables present
+
+      ` \c fakeNewsDB`
+
+   3. to open a relation/table:
+
+      `SELECT * FROM "table_name" `
+
+9. API request struct for
+
+   1. Facebook Request
+
+      ![fb_req](/uploads/3f176c1e9ff3369df8a159d971e14a05/fb_req.png)
+
+
+   2. Twitter Request
+
+      ![twitter_req](/uploads/b178bd7b382723d37eb050706374ed32/twitter_req.png)
+
+   3. web news Request
+
+      ![webNews_req](/uploads/b037653aca8a62fdaeb4fa43dff03600/webNews_req.png)
+
+
+## Work and PR
 
    
 
